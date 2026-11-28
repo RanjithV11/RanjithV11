@@ -9,7 +9,16 @@ Building stateful AI agents, enterprise data pipelines, and resilient Linux-back
 ---
 
 ### 🧑‍💻 About Me
-<img align="right" alt="Developer Coding Animation" width="320" src="https://raw.githubusercontent.com/anmol098/waka-readme-stats/master/images/coding.gif" />
+## 🧑‍💻 About Me
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="650" alt="Developer Coding & Debugging Animation" />
+</p>
+
+- 🎓 **Education:** B.Tech in Computer Science & Engineering (AI & ML) — Sreenidhi Institute of Science and Technology (CGPA: 8.29/10)
+- 🏢 **Enterprise Experience:** 1 year as a **Systems Engineer** at **Infosys** (Aug 2025 – Aug 2026), handling enterprise command center operations, 50+ ServiceNow incidents, root cause analysis, and RHEL/Linux production troubleshooting
+- 📜 **Certifications:** Generative AI Virtual Internship Program (Skillible) · AI - Machine Learning Engineer (IT-ITES Sector Skills Council NASSCOM)
+- 🎯 **Current Focus:** Bridging production Linux/backend engineering with agentic AI orchestration, automated data validation pipelines, and LLM evaluation workflows
 - 🎓 **Education:** B.Tech in Computer Science & Engineering (AI & ML) — Sreenidhi Institute of Science and Technology (CGPA: 8.29/10)
 - 🏢 **Enterprise Experience:** 1 year as a **Systems Engineer** at **Infosys** (Aug 2025 – Aug 2026), handling enterprise command center operations, 50+ ServiceNow incidents, root cause analysis, and RHEL/Linux production troubleshooting
 - 📜 **Certifications:** Generative AI Virtual Internship Program (Skillible) · AI - Machine Learning Engineer (IT-ITES Sector Skills Council NASSCOM)
