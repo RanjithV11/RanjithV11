@@ -8,7 +8,6 @@ Building stateful AI agents, enterprise data pipelines, and resilient Linux-back
 
 ---
 
-### 🧑‍💻 About Me
 ## 🧑‍💻 About Me
 
 <p align="center">
