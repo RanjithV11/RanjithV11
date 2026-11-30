@@ -81,7 +81,7 @@ Building stateful AI agents, enterprise data pipelines, and resilient Linux-back
 
 ### 🚀 Featured Engineering Projects
 
-#### 1. [ADP HCM Migration Simulator](https://github.com/RanjithV11/adp-hcm-migration-simulator)
+#### 1. [ HCM Migration Simulator](https://github.com/RanjithV11/adp-hcm-migration-simulator)
 * **Stack:** Python, PostgreSQL, MongoDB, Redis, Docker
 * **What it solves:** End-to-end enterprise HCM data migration engine processing 5,000+ legacy HR records using 20 configurable, business-editable CSV mapping rules.
 * **Engineering Highlights:** Achieved **99%+ data integrity** across 8 automated validation checks (record counts, salary reconciliation, missing fields, duplicate SSNs, referential integrity, business rules, formats, and status mapping), implemented **Redis lookup caching for 3x faster throughput**, and designed rerunnable loads with full cutover and rollback documentation.
